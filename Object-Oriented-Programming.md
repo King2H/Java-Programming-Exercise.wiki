@@ -1,7 +1,7 @@
 # Welcome to the Java-Programming-Exercise wiki!
 
 Graphical representation of OOP
-![image](https://user-images.githubusercontent.com/101885285/177183357-728f9a88-46d9-4a3b-9a9f-ae1f84effc1f.png)
+![image](https://user-images.githubusercontent.com/101885285/177183638-e2ba3840-3bcb-431d-bcb4-717a97d0089a.png)
 
 ## Pillars of Object Oriented Programming (OOP)
 ### 1. Encapsulation 
